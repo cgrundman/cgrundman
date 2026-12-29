@@ -1,49 +1,58 @@
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=cgrundman&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact&hide=jupyter%20notebook)
-![](https://github-readme-stats.vercel.app/api?username=cgrundman&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=cgrundman&theme=dark&hide_border=false)<br/>
+# Christian Grundman, M.Sc.
 
-# 🏆 GitHub Trophies:
-![](https://github-profile-trophy.vercel.app/?username=cgrundman&theme=darkhub&no-frame=true&no-bg=false&row=2&column=5&no-bg=true)
+**Research Assistant and PhD Student · Measurement and Control · University of Kassel**
 
-# 💻 Tech Stack:
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,opencv,pytorch,tensorflow,scikitlearn,matlab,c,cpp,ros,arduino,raspberrypi,html,css,bootstrap,javascript,react,redux,ts,angular,threejs,svg,aws,heroku,firebase,flask,django,mysql,sqlite,git,github,docker,selenium,windows,linux,ubuntu,debian" height="150"/>
-  </a>
-</p>
+I work at the intersection of robotics, measurement science, and scientific computing. My research focuses on drone-based environmental sensing, with an emphasis on laser spectroscopy for methane detection and quantification, and the integration of measurement systems into reproducible field workflows.
 
-## 📜 Certifications:
-<div>
-  <img src="https://images.credly.com/images/731e7ef4-9b0c-4d7b-ab65-23cc699c0aa3/twitter_thumb_201604_blob" width="140"/>
-  <img src="https://images.credly.com/images/f5c094f4-e07c-44e0-b685-4ffd8980fd53/blob" width="60"/>
-  <img src="https://images.credly.com/images/8eca8083-1281-4483-8608-03372739e1e7/blob" width="60"/>
-  <img src="https://images.credly.com/images/0c4e1dd5-5d3c-4974-9720-e09af4302e5e/blob" width="60"/>
-  <img src="https://images.credly.com/images/aa42e8b5-b36d-4b8c-abbe-c6a6f51fd7d9/blob" width="60"/>
-  <img src="https://images.credly.com/images/f6ff42b7-f84e-4ff5-8d0b-cca8289af93b/blob" width="60"/>
-  <img src="https://images.credly.com/images/06f29f7e-e735-4a3f-981e-e8b9771bf868/blob" width="60"/>
-  <img src="https://images.credly.com/images/73a3877d-afd4-42e3-bd8d-e20df4bbb2da/blob" width="60"/>
-  <img src="https://images.credly.com/images/10c0e6f1-88f4-4ec2-b328-27e00a54b7eb/blob" width="60"/>
-</div>
+[University Profile](https://www.uni-kassel.de/maschinenbau/en/institute/analyse-und-regelung-technischer-systeme/institutes/analyse-und-regelung-technischer-systeme/isac-mrt/members/person.html?cHash=570be1010eefa2ef758735b89b112780&tx_ukpersons_personfunctiondetail%5BpersonFunction%5D=851) · [LinkedIn](https://linkedin.com/in/christian-grundman)
 
-<div>
-  <img src="https://d1.awsstatic.com/training-and-certification/certification-badges/AWS-Certified-Cloud-Practitioner_badge.634f8a21af2e0e956ed8905a72366146ba22b74c.png" width="140"/>
-</div>
+## Research Interests
 
-## 🗣 Languages:
-<div>
-  <img src="https://uxwing.com/wp-content/themes/uxwing/download/flags-landmarks/usa-flag-round-circle-icon.png" width="30" />
-  <img src="https://uxwing.com/wp-content/themes/uxwing/download/flags-landmarks/germany-flag-round-circle-icon.png" width="30" />
-  <img src="https://uxwing.com/wp-content/themes/uxwing/download/flags-landmarks/iran-flag-round-circle-icon.png" width="30" />
-  <img src="https://uxwing.com/wp-content/themes/uxwing/download/flags-landmarks/spain-country-flag-round-icon.png" width="30" />
-</div>
+- **Optical measurement and spectroscopy** — open-path tunable diode laser absorption spectroscopy (TDLAS), sensor calibration, and methane quantification.
+- **Robotics and sensor integration** — UAV-based measurement systems, ROS 2, data acquisition, and robotic simulation.
+- **Environmental sensing** — wind-field characterization, gas dispersion, and spatial measurement analysis.
+- **Computer vision and spatial reconstruction** — aerial imaging, photogrammetry, structure from motion, and 3D visualization.
+- **Scientific computing** — numerical methods, signal and image processing, and reproducible research software.
 
+## Selected Public Repositories
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ctgrundm) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/christian-grundman) 
+### Robotics and Scientific Visualization
 
----
-[![](https://visitcount.itsvg.in/api?id=cgrundman&icon=0&color=0)](https://visitcount.itsvg.in)
+| Repository | Description |
+| --- | --- |
+| [ROS Tutorial](https://github.com/cgrundman/ROS-tutorial) | ROS Wiki tutorial exercises covering ROS fundamentals (currently ROS 1 examples). |
+| [Vector Field Plot](https://github.com/cgrundman/vector-field-plot) | Python examples for visualizing vector fields. |
+| [Vector Field Video Processor](https://github.com/cgrundman/vector-field-video-processor) | Exploratory video processing for vector-field generation. |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Imaging and Signal Processing
+
+| Repository | Description |
+| --- | --- |
+| [Computed Tomography](https://github.com/cgrundman/computed-tomography) | Educational CT simulation, algebraic image reconstruction, and metal artifact reduction in MATLAB. |
+| [Nuclear Magnetic Resonance](https://github.com/cgrundman/nuclear-magnetic-resonance) | Educational simulation of continuous-wave NMR, signal processing, and material classification. |
+
+### Geospatial Visualization
+
+[**Travel Atlas**](https://cgrundman.github.io/travel-map-visualization/) · [Source Code](https://github.com/cgrundman/travel-map-visualization)
+
+A personal cartography project combining Python-based map generation, geographic data processing, and an interactive atlas with travel histories, annual reviews, and individual trips.
+
+## Technical Focus
+
+| Domain | Tools and Methods |
+| --- | --- |
+| Scientific computing | Python, NumPy, SciPy, MATLAB |
+| Robotics and engineering | ROS 2, C++, Linux |
+| Imaging and data analysis | OpenCV, PyTorch, scikit-learn |
+| Visualization | Matplotlib, geospatial data processing, RViz |
+| Research software | Git, Docker, reproducible workflows |
+
+## Academic Background
+
+- **M.Sc. in Biomedical Engineering** — University of Lübeck / TH Lübeck, Germany
+- **B.S. in Mechanical Engineering** — North Carolina State University, USA
+
+<!--
+Add verified publications, released research datasets, and mature research
+software repositories here as they become publicly available.
+-->
